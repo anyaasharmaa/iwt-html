@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+
+
+    <meta charset="UTF-8">
+
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+
+    <title>CSE AIFT Batch 2026</title>
+
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+
+    <!-- Custom CSS -->
+    <style>
+
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f8f9fa;
+        }
+
+
+        .welcome-section {
+            background-color: #e9ecef;
+            padding: 30px;
+        }
+
+
+        .my-button {
+            background-color: darkred;
+            color: white;
+            border-radius: 20px;
+            padding: 10px 20px;
+            border: none;
+        }
+
+
+        .my-button:hover {
+            background-color: maroon;
+            color: white;
+        }
+
+
+        footer {
+            background-color: #212529;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+
+    </style>
+
+
+</head>
+
+
+<body>
+
+
+
+
+    <!-- Task 7 and 16: Responsive Navigation Bar -->
+
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
+
+        <div class="container">
+
+
+            <a class="navbar-brand" href="#home">
+                Chitkara University
+            </a>
+
+
+            <!-- Navbar Toggler Button -->
+
+
+            <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#myNavbar">
+
+
+                <span class="navbar-toggler-icon"></span>
+
+
+            </button>
+
+
+
+
+            <!-- Navigation Links -->
+
+
+            <div class="collapse navbar-collapse" id="myNavbar">
+
+
+                <ul class="navbar-nav ms-auto">
+
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#subjects">Subjects</a>
+                    </li>
+
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+
+
+                </ul>
+
+
+            </div>
+
+
+        </div>
+
+
+    </nav>
+
+
+
+
+    <!-- Task 3, 4, 5 and 6: Introduction, Container,
+         Typography and Utility Classes -->
+
+
+    <section class="container welcome-section mt-4 text-center"
+             id="home">
+
+
+        <h1 class="text-primary">
+            Welcome to CSE AIFT Batch 2026
+        </h1>
+
+
+        <p class="lead mt-3">
+            Welcome to Chitkara University!
+            Learn programming, web development and
+            emerging technologies.
+        </p>
+
+
+        <h3 class="mt-3">
+            About Our Programme
+        </h3>
+
+
+        <p>
+            CSE AIFT helps students develop technical
+            knowledge and problem-solving skills.
+        </p>
+
+
+    </section>
+
+
+
+
+    <!-- Task 10: Mobile-First Approach -->
+
+
+    <div class="container text-center mt-3">
+
+
+        <p class="d-none d-md-block text-success">
+            Welcome to CSE AIFT – Desktop and Tablet View
+        </p>
+
+
+    </div>
+
+
+
+
+    <!-- Task 8 and 9: Bootstrap Grid System,
+         Rows, Columns and Responsive Grid Layout -->
+
+
+    <section class="container mt-5" id="about">
+
+
+        <h2 class="text-center text-primary mb-4">
+            About Our Programme
+        </h2>
+
+
+        <div class="row g-3">
+
+
+            <!-- Column 1 -->
+
+
+            <div class="col-12 col-md-6 col-lg-4">
+
+
+                <div class="bg-white p-3 shadow-sm h-100">
+
+
+                    <h4>Programme Overview</h4>
+
+
+                    <p>
+                        Learn the fundamentals of
+                        computer science and technology.
+                    </p>
+
+
+                </div>
+
+
+            </div>
+
+
+
+
+            <!-- Column 2 -->
+
+
+            <div class="col-12 col-md-6 col-lg-4">
+
+
+                <div class="bg-white p-3 shadow-sm h-100">
+
+
+                    <h4>Learning Objectives</h4>
+
+
+                    <p>
+                        Develop programming and
+                        problem-solving skills.
+                    </p>
+
+
+                </div>
+
+
+            </div>
+
+
+
+
+            <!-- Column 3 -->
+
+
+            <div class="col-12 col-md-6 col-lg-4">
+
+
+                <div class="bg-white p-3 shadow-sm h-100">
+
+
+                    <h4>Career Opportunities</h4>
+
+
+                    <p>
+                        Explore careers in software
+                        development and artificial intelligence.
+                    </p>
+
+
+                </div>
+
+
+            </div>
+
+
+        </div>
+
+
+    </section>
+
+
+
+
+    <!-- Task 11: Bootstrap Cards -->
+
+
+    <section class="container mt-5" id="subjects">
+
+
+        <h2 class="text-center text-primary mb-4">
+            Our Subjects
+        </h2>
+
+
+        <div class="row g-4">
+
+
+
+
+            <!-- Card 1 -->
+
+
+            <div class="col-12 col-md-6">
+
+
+                <div class="card h-100 shadow-sm">
+
+
+                    <img src="https://placehold.co/600x250/0d6efd/ffffff?text=Python+Programming"
+                         class="card-img-top img-fluid"
+                         alt="Python Programming">
+
+
+                    <div class="card-body">
+
+
+                        <h5 class="card-title">
+                            Python Programming
+                        </h5>
+
+
+                        <p class="card-text">
+                            Learn Python basics, variables,
+                            operators and control structures.
+                        </p>
+
+
+                        <button class="btn btn-primary">
+                            Learn More
+                        </button>
+
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+
+
+
+            <!-- Card 2 -->
+
+
+            <div class="col-12 col-md-6">
+
+
+                <div class="card h-100 shadow-sm">
+
+
+                    <img src="https://placehold.co/600x250/198754/ffffff?text=Web+Technologies"
+                         class="card-img-top img-fluid"
+                         alt="Web Technologies">
+
+
+                    <div class="card-body">
+
+
+                        <h5 class="card-title">
+                            Introduction to Web Technologies
+                        </h5>
+
+
+                        <p class="card-text">
+                            Learn HTML, CSS and Bootstrap
+                            to develop responsive websites.
+                        </p>
+
+
+                        <button class="btn btn-success">
+                            Learn More
+                        </button>
+
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+
+        </div>
+
+
+    </section>
+
+
+
+
+    <!-- Task 12 and 18: Bootstrap Buttons
+         and Bootstrap Customization -->
+
+
+    <section class="container mt-5">
+
+
+        <h2 class="text-center text-primary">
+            Bootstrap Buttons
+        </h2>
+
+
+        <div class="text-center mt-3">
+
+
+            <button class="btn btn-primary m-2">
+                Register
+            </button>
+
+
+            <button class="btn btn-success m-2">
+                Submit
+            </button>
+
+
+            <button class="btn btn-danger m-2">
+                Cancel
+            </button>
+
+
+            <!-- Customized Button -->
+
+
+            <button class="btn my-button m-2">
+                Customized Button
+            </button>
+
+
+        </div>
+
+
+    </section>
+
+
+
+
+    <!-- Task 13: Bootstrap Form -->
+
+
+    <section class="container mt-5" id="contact">
+
+
+        <h2 class="text-center text-primary mb-4">
+            Student Registration Form
+        </h2>
+
+
+        <div class="row justify-content-center">
+
+
+            <div class="col-12 col-md-8 col-lg-6">
+
+
+                <form class="bg-white p-4 shadow-sm">
+
+
+                    <!-- Student Name -->
+
+
+                    <div class="mb-3">
+
+
+                        <label class="form-label">
+                            Student Name
+                        </label>
+
+
+                        <input type="text"
+                               class="form-control"
+                               placeholder="Enter your name">
+
+
+                    </div>
+
+
+
+
+                    <!-- Email Address -->
+
+
+                    <div class="mb-3">
+
+
+                        <label class="form-label">
+                            Email Address
+                        </label>
+
+
+                        <input type="email"
+                               class="form-control"
+                               placeholder="Enter your email">
+
+
+                    </div>
+
+
+
+
+                    <!-- Course -->
+
+
+                    <div class="mb-3">
+
+
+                        <label class="form-label">
+                            Select Course
+                        </label>
+
+
+                        <select class="form-select">
+
+
+                            <option selected>
+                                Choose Course
+                            </option>
+
+
+                            <option>
+                                CSE AIFT
+                            </option>
+
+
+                            <option>
+                                CSE
+                            </option>
+
+
+                            <option>
+                                AIML
+                            </option>
+
+
+                        </select>
+
+
+                    </div>
+
+
+
+
+                    <!-- Submit Button -->
+
+
+                    <button type="submit"
+                            class="btn btn-primary">
+
+
+                        Submit
+
+
+                    </button>
+
+
+                </form>
+
+
+            </div>
+
+
+        </div>
+
+
+    </section>
+
+
+
+
+    <!-- Task 14 and 15: Bootstrap Table
+         and Responsive Table -->
+
+
+    <section class="container mt-5">
+
+
+        <h2 class="text-center text-primary mb-4">
+            Class Timetable
+        </h2>
+
+
+        <div class="table-responsive">
+
+
+            <table class="table table-striped table-bordered">
+
+
+                <thead class="table-dark">
+
+
+                    <tr>
+                        <th>Day</th>
+                        <th>Subject</th>
+                        <th>Faculty</th>
+                    </tr>
+
+
+                </thead>
+
+
+                <tbody>
+
+
+                    <tr>
+                        <td>Monday</td>
+                        <td>Python Programming</td>
+                        <td>Faculty A</td>
+                    </tr>
+
+
+                    <tr>
+                        <td>Tuesday</td>
+                        <td>Web Technologies</td>
+                        <td>Prof. (Dr.) Monika Sethi</td>
+                    </tr>
+
+
+                    <tr>
+                        <td>Wednesday</td>
+                        <td>Mathematics</td>
+                        <td>Faculty B</td>
+                    </tr>
+
+
+                </tbody>
+
+
+            </table>
+
+
+        </div>
+
+
+    </section>
+
+
+
+
+    <!-- Task 17: Bootstrap Modal -->
+
+
+    <section class="container mt-5 text-center">
+
+
+        <h2 class="text-primary">
+            Admission Enquiry
+        </h2>
+
+
+        <!-- Button to Open Modal -->
+
+
+        <button type="button"
+                class="btn btn-danger mt-3"
+                data-bs-toggle="modal"
+                data-bs-target="#myModal">
+
+
+            Admission Enquiry
+
+
+        </button>
+
+
+
+
+        <!-- Main Modal Container -->
+
+
+        <div class="modal fade" id="myModal"
+             tabindex="-1"
+             aria-labelledby="myModalLabel"
+             aria-hidden="true">
+
+
+            <!-- Modal Dialog -->
+
+
+            <div class="modal-dialog">
+
+
+                <!-- Modal Content -->
+
+
+                <div class="modal-content">
+
+
+                    <!-- Modal Header -->
+
+
+                    <div class="modal-header">
+
+
+                        <h5 class="modal-title"
+                            id="myModalLabel">
+
+
+                            Welcome to Chitkara University
+
+
+                        </h5>
+
+
+                        <button type="button"
+                                class="btn-close"
+                                data-bs-dismiss="modal">
+
+
+                        </button>
+
+
+                    </div>
+
+
+
+
+                    <!-- Modal Body -->
+
+
+                    <div class="modal-body">
+
+
+                        Thank you for your interest!
+                        Welcome to CSE AIFT Batch 2026.
+
+
+                    </div>
+
+
+
+
+                    <!-- Modal Footer -->
+
+
+                    <div class="modal-footer">
+
+
+                        <button type="button"
+                                class="btn btn-secondary"
+                                data-bs-dismiss="modal">
+
+
+                            Close
+
+
+                        </button>
+
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+
+        </div>
+
+
+    </section>
+
+
+
+
+    <!-- Task 20: Footer -->
+
+
+    <footer class="mt-5">
+
+
+        <p>
+            Chitkara University, Punjab
+        </p>
+
+
+        <p>
+            CSE AIFT Batch 2026
+        </p>
+
+
+        <p>
+            Faculty: Prof. (Dr.) Monika Sethi
+        </p>
+
+
+        <p>
+            &copy; 2026 All Rights Reserved
+        </p>
+
+
+    </footer>
+
+
+
+
+    <!-- Task 20: Unit Summary -->
+
+
+    <section class="container mt-4 mb-4">
+
+
+        <h3 class="text-center text-primary">
+            What I Learned
+        </h3>
+
+
+        <ul>
+
+
+            <li>
+                Bootstrap helps in developing responsive websites.
+            </li>
+
+
+            <li>
+                Bootstrap provides ready-made classes for
+                grids, buttons, cards, forms and tables.
+            </li>
+
+
+            <li>
+                Bootstrap supports mobile-first web design.
+            </li>
+
+
+        </ul>
+
+
+    </section>
+
+
+
+
+    <!-- Bootstrap JavaScript Bundle -->
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+
+</body>
+
+
+</html>

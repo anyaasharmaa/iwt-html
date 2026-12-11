@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Transform Effects</title>
+
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f2f2f2;
+        }
+
+
+        h1 {
+            color: darkblue;
+        }
+
+
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 70px;
+            padding: 50px;
+        }
+
+
+        .box {
+            width: 100px;
+            height: 100px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-weight: bold;
+            border-radius: 10px;
+        }
+
+
+        /* Box 1: Move right */
+        .box1 {
+            background-color: royalblue;
+            transform: translateX(50px);
+        }
+
+
+        /* Box 2: Rotate */
+        .box2 {
+            background-color: green;
+            transform: rotate(30deg);
+        }
+
+
+        /* Box 3: Increase size */
+        .box3 {
+            background-color: orangered;
+            transform: scale(1.2);
+        }
+
+
+        /* Box 4: Slant horizontally */
+        .box4 {
+            background-color: purple;
+            transform: skewX(20deg);
+        }
+
+
+        .item {
+            width: 150px;
+        }
+
+
+        h3 {
+            color: #333;
+        }
+    </style>
+</head>
+
+
+<body>
+
+
+    <h1>CSS Transform Effects</h1>
+
+
+    <div class="container">
+
+
+        <div class="item">
+            <h3>Translate X</h3>
+            <div class="box box1">Box 1</div>
+        </div>
+
+
+        <div class="item">
+            <h3>Rotate</h3>
+            <div class="box box2">Box 2</div>
+        </div>
+
+
+        <div class="item">
+            <h3>Scale</h3>
+            <div class="box box3">Box 3</div>
+        </div>
+
+
+        <div class="item">
+            <h3>Skew X</h3>
+            <div class="box box4">Box 4</div>
+        </div>
+
+
+    </div>
+
+
+</body>
+</html>
